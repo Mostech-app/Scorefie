@@ -1,27 +1,27 @@
 {
  "h2h": [
-  "Juventus",
-  "Venezia",
+  "Fiorentina",
+  "Monza",
   "Draw",
   "Bologna",
-  "Udinese",
-  "Genoa",
-  "Sassuolo",
-  "AC Milan"
+  "Venezia",
+  "Frosinone",
+  "Parma",
+  "Lazio"
  ],
  "totals": [
   "Over",
   "Under"
  ],
  "h2h_lay": [
-  "Juventus",
-  "Venezia",
+  "Fiorentina",
+  "Monza",
   "Draw",
   "Bologna",
-  "Udinese",
-  "Genoa",
-  "Sassuolo",
-  "AC Milan"
+  "Venezia",
+  "Frosinone",
+  "Parma",
+  "Lazio"
  ],
  "alternate_totals": [
   "Over",
@@ -40,13 +40,8 @@
   "No"
  ],
  "double_chance": [
-  "Juventus or Draw",
-  "Venezia or Draw",
-  "Juventus or Venezia",
-  "Bologna or Draw",
-  "Udinese or Draw",
-  "Bologna or Udinese",
-  "Genoa or Draw",
-  "Sassuolo or Draw"
+  "Fiorentina or Draw",
+  "Monza or Draw",
+  "Fiorentina or Monza"
  ]
 }
