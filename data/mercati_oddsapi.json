@@ -1,27 +1,27 @@
 {
  "h2h": [
-  "Frosinone",
-  "Parma",
+  "Fiorentina",
+  "Udinese",
   "Draw",
-  "Lazio",
-  "Torino",
-  "Genoa",
-  "Inter Milan",
-  "Fiorentina"
+  "Napoli",
+  "Sassuolo",
+  "AS Roma",
+  "Monza",
+  "Como"
  ],
  "totals": [
   "Over",
   "Under"
  ],
  "h2h_lay": [
-  "Frosinone",
-  "Parma",
+  "Fiorentina",
+  "Udinese",
   "Draw",
-  "Lazio",
-  "Torino",
-  "Genoa",
-  "Inter Milan",
-  "Fiorentina"
+  "Napoli",
+  "Sassuolo",
+  "AS Roma",
+  "Monza",
+  "Como"
  ],
  "alternate_totals": [
   "Over",
@@ -40,13 +40,13 @@
   "No"
  ],
  "double_chance": [
-  "Frosinone or Draw",
-  "Parma or Draw",
-  "Frosinone or Parma",
-  "Lazio or Draw",
-  "Torino or Draw",
-  "Lazio or Torino",
-  "Genoa or Draw",
-  "Inter Milan or Draw"
+  "Fiorentina or Draw",
+  "Udinese or Draw",
+  "Fiorentina or Udinese",
+  "Napoli or Draw",
+  "Sassuolo or Draw",
+  "Napoli or Sassuolo",
+  "AS Roma or Draw",
+  "Monza or Draw"
  ]
 }
