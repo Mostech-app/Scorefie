@@ -1,50 +1,26 @@
 {
  "h2h": [
-  "Atalanta BC",
-  "Lecce",
-  "Draw",
-  "AC Milan",
-  "Cagliari",
   "AS Roma",
   "Bologna",
-  "Como"
+  "Draw",
+  "Como",
+  "Monza",
+  "Frosinone",
+  "Inter Milan",
+  "Lecce"
  ],
  "totals": [
   "Over",
   "Under"
  ],
  "h2h_lay": [
-  "Atalanta BC",
-  "Lecce",
-  "Draw",
-  "AC Milan",
-  "Cagliari",
   "AS Roma",
   "Bologna",
-  "Como"
- ],
- "alternate_totals": [
-  "Over",
-  "Under"
- ],
- "alternate_totals_cards": [
-  "Over",
-  "Under"
- ],
- "alternate_totals_corners": [
-  "Over",
-  "Under"
- ],
- "btts": [
-  "Yes",
-  "No"
- ],
- "double_chance": [
-  "Atalanta BC or Draw",
-  "Lecce or Draw",
-  "Atalanta BC or Lecce",
-  "AC Milan or Draw",
-  "Cagliari or Draw",
-  "AC Milan or Cagliari"
+  "Draw",
+  "Como",
+  "Monza",
+  "Frosinone",
+  "Inter Milan",
+  "Lecce"
  ]
 }
