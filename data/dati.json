@@ -1,4 +1,1163 @@
 {
- "aggiornato": "2026-12-04T07:05+00:00",
- "partite": []
+ "aggiornato": "2026-12-05T06:58+00:00",
+ "partite": [
+  {
+   "id": 0,
+   "data": "2026-12-04T19:45:00+00:00",
+   "h": "Bologna",
+   "a": "Roma",
+   "arbitro": null,
+   "lam": [
+    0.93,
+    2.04,
+    9.7,
+    3.9
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 5.0,
+     "b": "migliore"
+    },
+    "Esito 1X2|X": {
+     "q": 3.8,
+     "b": "migliore"
+    },
+    "Esito 1X2|2": {
+     "q": 1.8,
+     "b": "migliore"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.85,
+     "b": "migliore"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.0,
+     "b": "migliore"
+    }
+   }
+  },
+  {
+   "id": 1,
+   "data": "2026-12-05T14:00:00+00:00",
+   "h": "Monza",
+   "a": "Como",
+   "arbitro": null,
+   "lam": [
+    0.99,
+    2.16,
+    9.6,
+    2.9
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 8.0,
+     "b": "migliore"
+    },
+    "Esito 1X2|X": {
+     "q": 5.25,
+     "b": "migliore"
+    },
+    "Esito 1X2|2": {
+     "q": 1.49,
+     "b": "1xBet"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.53,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.69,
+     "b": "Coolbet"
+    },
+    "Gol|Over 3,0": {
+     "q": 1.83,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,0": {
+     "q": 2.12,
+     "b": "Coolbet"
+    },
+    "Gol|Over 3,5": {
+     "q": 2.42,
+     "b": "Matchbook"
+    },
+    "Gol|Under 3,5": {
+     "q": 1.72,
+     "b": "1xBet"
+    },
+    "Gol|Over 2,0": {
+     "q": 1.23,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 2,25": {
+     "q": 1.38,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 2,75": {
+     "q": 1.65,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,25": {
+     "q": 2.08,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,75": {
+     "q": 2.69,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 4,0": {
+     "q": 3.34,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,0": {
+     "q": 4.7,
+     "b": "Coolbet"
+    },
+    "Gol|Under 2,25": {
+     "q": 3.18,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,75": {
+     "q": 2.33,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,25": {
+     "q": 1.81,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,75": {
+     "q": 1.5,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 4,0": {
+     "q": 1.38,
+     "b": "1xBet"
+    },
+    "Cartellini|Over 3,0": {
+     "q": 2.11,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 2,0": {
+     "q": 1.31,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 2,5": {
+     "q": 1.69,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 3,5": {
+     "q": 2.59,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 4,0": {
+     "q": 3.68,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 3,0": {
+     "q": 1.75,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 2,0": {
+     "q": 3.31,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 2,5": {
+     "q": 2.16,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 3,5": {
+     "q": 1.49,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 4,0": {
+     "q": 1.26,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 9,0": {
+     "q": 1.86,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 8,0": {
+     "q": 1.46,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 8,5": {
+     "q": 1.66,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 9,5": {
+     "q": 2.09,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 10,0": {
+     "q": 2.37,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 9,0": {
+     "q": 1.99,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 8,0": {
+     "q": 2.66,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 8,5": {
+     "q": 2.23,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 9,5": {
+     "q": 1.75,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 10,0": {
+     "q": 1.57,
+     "b": "Pinnacle"
+    },
+    "Gol|Gol (GG)": {
+     "q": 1.74,
+     "b": "Matchbook"
+    },
+    "Gol|No gol (NG)": {
+     "q": 2.3,
+     "b": "Pinnacle"
+    },
+    "Doppia chance|X2": {
+     "q": 1.13,
+     "b": "Pinnacle"
+    },
+    "Doppia chance|1X": {
+     "q": 2.87,
+     "b": "Pinnacle"
+    },
+    "Doppia chance|12": {
+     "q": 1.22,
+     "b": "1xBet"
+    },
+    "Gol|Over 1,0": {
+     "q": 1.04,
+     "b": "Coolbet"
+    },
+    "Gol|Over 1,5": {
+     "q": 1.17,
+     "b": "Coolbet"
+    },
+    "Gol|Over 4,5": {
+     "q": 4.0,
+     "b": "Coolbet"
+    },
+    "Gol|Over 5,0": {
+     "q": 6.8,
+     "b": "Coolbet"
+    },
+    "Gol|Over 5,5": {
+     "q": 7.5,
+     "b": "Coolbet"
+    },
+    "Gol|Over 6,5": {
+     "q": 8.7,
+     "b": "1xBet"
+    },
+    "Gol|Over 7,5": {
+     "q": 9.85,
+     "b": "1xBet"
+    },
+    "Gol|Over 8,5": {
+     "q": 11.6,
+     "b": "1xBet"
+    },
+    "Gol|Under 0,5": {
+     "q": 18.5,
+     "b": "Coolbet"
+    },
+    "Gol|Under 1,0": {
+     "q": 15.5,
+     "b": "Coolbet"
+    },
+    "Gol|Under 1,5": {
+     "q": 5.8,
+     "b": "Coolbet"
+    },
+    "Gol|Under 4,5": {
+     "q": 1.28,
+     "b": "Coolbet"
+    },
+    "Gol|Under 5,0": {
+     "q": 1.13,
+     "b": "Coolbet"
+    },
+    "Gol|Under 5,5": {
+     "q": 1.11,
+     "b": "Coolbet"
+    },
+    "Gol|Under 6,5": {
+     "q": 1.04,
+     "b": "1xBet"
+    },
+    "Gol|Under 7,5": {
+     "q": 1.02,
+     "b": "1xBet"
+    },
+    "Gol|Over 0,5": {
+     "q": 1.03,
+     "b": "Coolbet"
+    },
+    "Gol|Over 6,0": {
+     "q": 14.5,
+     "b": "Coolbet"
+    },
+    "Gol|Under 6,0": {
+     "q": 1.04,
+     "b": "Coolbet"
+    }
+   }
+  },
+  {
+   "id": 2,
+   "data": "2026-12-05T17:00:00+00:00",
+   "h": "Frosinone",
+   "a": "Inter",
+   "arbitro": null,
+   "lam": [
+    1.93,
+    2.33,
+    11.0,
+    3.1
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 6.0,
+     "b": "Betfair"
+    },
+    "Esito 1X2|X": {
+     "q": 5.6,
+     "b": "Betfair"
+    },
+    "Esito 1X2|2": {
+     "q": 1.53,
+     "b": "migliore"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.27,
+     "b": "migliore"
+    },
+    "Gol|Under 2,5": {
+     "q": 4.1,
+     "b": "migliore"
+    },
+    "Gol|Over 4,0": {
+     "q": 2.02,
+     "b": "Coolbet"
+    },
+    "Gol|Under 4,0": {
+     "q": 1.92,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,5": {
+     "q": 1.68,
+     "b": "1xBet"
+    },
+    "Gol|Under 3,5": {
+     "q": 2.38,
+     "b": "1xBet"
+    },
+    "Gol|Over 3,0": {
+     "q": 1.36,
+     "b": "Coolbet"
+    },
+    "Gol|Over 3,25": {
+     "q": 1.47,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,75": {
+     "q": 1.77,
+     "b": "BetOnline.ag"
+    },
+    "Gol|Over 4,25": {
+     "q": 2.19,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 4,5": {
+     "q": 2.5,
+     "b": "Coolbet"
+    },
+    "Gol|Over 4,75": {
+     "q": 2.74,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 5,0": {
+     "q": 3.5,
+     "b": "Coolbet"
+    },
+    "Gol|Under 3,0": {
+     "q": 3.44,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,25": {
+     "q": 2.72,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,75": {
+     "q": 2.13,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 4,25": {
+     "q": 1.72,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 4,5": {
+     "q": 1.6,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 4,75": {
+     "q": 1.46,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 5,0": {
+     "q": 1.35,
+     "b": "1xBet"
+    },
+    "Cartellini|Over 3,0": {
+     "q": 1.75,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 2,0": {
+     "q": 1.17,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 2,5": {
+     "q": 1.47,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 3,5": {
+     "q": 2.21,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 4,0": {
+     "q": 2.94,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 3,0": {
+     "q": 2.11,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 2,0": {
+     "q": 4.74,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 2,5": {
+     "q": 2.66,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 3,5": {
+     "q": 1.7,
+     "b": "MyBookie.ag"
+    },
+    "Cartellini|Under 4,0": {
+     "q": 1.38,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 10,5": {
+     "q": 1.93,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 9,5": {
+     "q": 1.57,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 10,0": {
+     "q": 1.71,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 11,0": {
+     "q": 2.15,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 11,5": {
+     "q": 2.37,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 10,5": {
+     "q": 1.9,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 9,5": {
+     "q": 2.35,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 10,0": {
+     "q": 2.12,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 11,0": {
+     "q": 1.69,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 11,5": {
+     "q": 1.56,
+     "b": "Pinnacle"
+    },
+    "Gol|Gol (GG)": {
+     "q": 1.42,
+     "b": "Matchbook"
+    },
+    "Gol|No gol (NG)": {
+     "q": 3.3,
+     "b": "Pinnacle"
+    },
+    "Doppia chance|1X": {
+     "q": 2.83,
+     "b": "Pinnacle"
+    },
+    "Doppia chance|X2": {
+     "q": 1.18,
+     "b": "1xBet"
+    },
+    "Doppia chance|12": {
+     "q": 1.18,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 1,5": {
+     "q": 1.08,
+     "b": "Coolbet"
+    },
+    "Gol|Over 2,0": {
+     "q": 1.09,
+     "b": "Coolbet"
+    },
+    "Gol|Over 5,5": {
+     "q": 4.15,
+     "b": "Coolbet"
+    },
+    "Gol|Over 6,0": {
+     "q": 6.3,
+     "b": "Coolbet"
+    },
+    "Gol|Over 6,5": {
+     "q": 7.5,
+     "b": "Coolbet"
+    },
+    "Gol|Over 7,5": {
+     "q": 8.5,
+     "b": "1xBet"
+    },
+    "Gol|Over 8,5": {
+     "q": 9.75,
+     "b": "1xBet"
+    },
+    "Gol|Over 9,5": {
+     "q": 11.6,
+     "b": "1xBet"
+    },
+    "Gol|Under 0,5": {
+     "q": 11.6,
+     "b": "1xBet"
+    },
+    "Gol|Under 1,5": {
+     "q": 10.0,
+     "b": "Coolbet"
+    },
+    "Gol|Under 2,0": {
+     "q": 8.7,
+     "b": "Coolbet"
+    },
+    "Gol|Under 5,5": {
+     "q": 1.27,
+     "b": "Coolbet"
+    },
+    "Gol|Under 6,0": {
+     "q": 1.12,
+     "b": "1xBet"
+    },
+    "Gol|Under 6,5": {
+     "q": 1.12,
+     "b": "Coolbet"
+    },
+    "Gol|Under 7,5": {
+     "q": 1.04,
+     "b": "1xBet"
+    },
+    "Gol|Under 8,5": {
+     "q": 1.02,
+     "b": "1xBet"
+    },
+    "Gol|Under 1,0": {
+     "q": 29.5,
+     "b": "Coolbet"
+    }
+   }
+  },
+  {
+   "id": 3,
+   "data": "2026-12-05T19:45:00+00:00",
+   "h": "Napoli",
+   "a": "Lecce",
+   "arbitro": null,
+   "lam": [
+    2.05,
+    0.76,
+    10.1,
+    3.4
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 1.39,
+     "b": "1xBet"
+    },
+    "Esito 1X2|X": {
+     "q": 5.9,
+     "b": "Betfair"
+    },
+    "Esito 1X2|2": {
+     "q": 10.0,
+     "b": "Unibet (SE)"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.6,
+     "b": "migliore"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.85,
+     "b": "Coolbet"
+    },
+    "Gol|Over 3,25": {
+     "q": 1.97,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,25": {
+     "q": 1.92,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,5": {
+     "q": 2.25,
+     "b": "1xBet"
+    },
+    "Gol|Under 3,5": {
+     "q": 1.75,
+     "b": "1xBet"
+    },
+    "Gol|Over 3,0": {
+     "q": 1.74,
+     "b": "1xBet"
+    },
+    "Gol|Under 3,0": {
+     "q": 2.23,
+     "b": "Coolbet"
+    },
+    "Gol|Over 2,25": {
+     "q": 1.33,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 2,75": {
+     "q": 1.57,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,75": {
+     "q": 2.51,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 4,0": {
+     "q": 3.05,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 4,25": {
+     "q": 3.39,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,25": {
+     "q": 3.46,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,75": {
+     "q": 2.51,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,75": {
+     "q": 1.57,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 4,0": {
+     "q": 1.43,
+     "b": "Coolbet"
+    },
+    "Gol|Under 4,25": {
+     "q": 1.34,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 2,5": {
+     "q": 2.11,
+     "b": "MyBookie.ag"
+    },
+    "Cartellini|Over 1,5": {
+     "q": 1.3,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 2,0": {
+     "q": 1.5,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 3,0": {
+     "q": 2.63,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Over 3,5": {
+     "q": 3.11,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 2,5": {
+     "q": 1.8,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 1,5": {
+     "q": 3.37,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 2,0": {
+     "q": 2.58,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 3,0": {
+     "q": 1.48,
+     "b": "Pinnacle"
+    },
+    "Cartellini|Under 3,5": {
+     "q": 1.34,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 10,0": {
+     "q": 1.89,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 9,0": {
+     "q": 1.49,
+     "b": "Pinnacle"
+    },
+    "Corner|Over 9,5": {
+     "q": 1.71,
+     "b": "MyBookie.ag"
+    },
+    "Corner|Over 10,5": {
+     "q": 2.12,
+     "b": "MyBookie.ag"
+    },
+    "Corner|Over 11,0": {
+     "q": 2.43,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 10,0": {
+     "q": 1.94,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 9,0": {
+     "q": 2.56,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 9,5": {
+     "q": 2.16,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 10,5": {
+     "q": 1.72,
+     "b": "Pinnacle"
+    },
+    "Corner|Under 11,0": {
+     "q": 1.53,
+     "b": "Pinnacle"
+    },
+    "Gol|Gol (GG)": {
+     "q": 1.8,
+     "b": "Matchbook"
+    },
+    "Gol|No gol (NG)": {
+     "q": 2.2,
+     "b": "Matchbook"
+    },
+    "Doppia chance|X2": {
+     "q": 3.44,
+     "b": "Pinnacle"
+    },
+    "Doppia chance|1X": {
+     "q": 1.1,
+     "b": "Pinnacle"
+    },
+    "Doppia chance|12": {
+     "q": 1.18,
+     "b": "1xBet"
+    },
+    "Gol|Over 1,0": {
+     "q": 1.03,
+     "b": "Coolbet"
+    },
+    "Gol|Over 1,5": {
+     "q": 1.15,
+     "b": "Coolbet"
+    },
+    "Gol|Over 2,0": {
+     "q": 1.2,
+     "b": "Coolbet"
+    },
+    "Gol|Over 4,5": {
+     "q": 3.7,
+     "b": "Coolbet"
+    },
+    "Gol|Over 5,0": {
+     "q": 6.1,
+     "b": "Coolbet"
+    },
+    "Gol|Over 5,5": {
+     "q": 6.9,
+     "b": "Coolbet"
+    },
+    "Gol|Over 6,5": {
+     "q": 9.95,
+     "b": "1xBet"
+    },
+    "Gol|Over 7,5": {
+     "q": 11.6,
+     "b": "1xBet"
+    },
+    "Gol|Under 0,5": {
+     "q": 22.0,
+     "b": "Coolbet"
+    },
+    "Gol|Under 1,0": {
+     "q": 18.0,
+     "b": "Coolbet"
+    },
+    "Gol|Under 1,5": {
+     "q": 6.2,
+     "b": "Coolbet"
+    },
+    "Gol|Under 2,0": {
+     "q": 5.1,
+     "b": "Coolbet"
+    },
+    "Gol|Under 4,5": {
+     "q": 1.32,
+     "b": "Coolbet"
+    },
+    "Gol|Under 5,0": {
+     "q": 1.15,
+     "b": "Coolbet"
+    },
+    "Gol|Under 5,5": {
+     "q": 1.13,
+     "b": "Coolbet"
+    },
+    "Gol|Under 6,5": {
+     "q": 1.02,
+     "b": "1xBet"
+    },
+    "Corner|Over 8,5": {
+     "q": 1.43,
+     "b": "MyBookie.ag"
+    },
+    "Corner|Under 8,5": {
+     "q": 2.62,
+     "b": "MyBookie.ag"
+    },
+    "Gol|Over 0,5": {
+     "q": 1.02,
+     "b": "Coolbet"
+    },
+    "Gol|Over 6,0": {
+     "q": 13.0,
+     "b": "Coolbet"
+    },
+    "Gol|Under 6,0": {
+     "q": 1.05,
+     "b": "Coolbet"
+    }
+   }
+  },
+  {
+   "id": 4,
+   "data": "2026-12-06T11:30:00+00:00",
+   "h": "Genoa",
+   "a": "Torino",
+   "arbitro": null,
+   "lam": [
+    1.19,
+    1.18,
+    9.3,
+    3.2
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 2.36,
+     "b": "Betfair"
+    },
+    "Esito 1X2|X": {
+     "q": 3.35,
+     "b": "Unibet (SE)"
+    },
+    "Esito 1X2|2": {
+     "q": 3.7,
+     "b": "Betfair"
+    },
+    "Gol|Over 2,5": {
+     "q": 2.4,
+     "b": "Matchbook"
+    },
+    "Gol|Under 2,5": {
+     "q": 1.71,
+     "b": "1xBet"
+    },
+    "Gol|Over 2,25": {
+     "q": 2.03,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,25": {
+     "q": 1.86,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 2,0": {
+     "q": 1.7,
+     "b": "Coolbet"
+    },
+    "Gol|Under 2,0": {
+     "q": 2.26,
+     "b": "Coolbet"
+    }
+   }
+  },
+  {
+   "id": 5,
+   "data": "2026-12-06T14:00:00+00:00",
+   "h": "Lazio",
+   "a": "Atalanta",
+   "arbitro": null,
+   "lam": [
+    2.81,
+    0.94,
+    9.8,
+    2.7
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 2.07,
+     "b": "1xBet"
+    },
+    "Esito 1X2|X": {
+     "q": 4.05,
+     "b": "1xBet"
+    },
+    "Esito 1X2|2": {
+     "q": 3.7,
+     "b": "Betfair"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.5,
+     "b": "migliore"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.7,
+     "b": "migliore"
+    },
+    "Gol|Over 3,0": {
+     "q": 1.78,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 3,0": {
+     "q": 2.14,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,5": {
+     "q": 2.3,
+     "b": "Unibet (SE)"
+    },
+    "Gol|Under 3,5": {
+     "q": 1.74,
+     "b": "1xBet"
+    }
+   }
+  },
+  {
+   "id": 6,
+   "data": "2026-12-06T17:00:00+00:00",
+   "h": "Juventus",
+   "a": "Udinese",
+   "arbitro": null,
+   "lam": [
+    1.98,
+    0.85,
+    10.7,
+    3.0
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 1.48,
+     "b": "Betfair"
+    },
+    "Esito 1X2|X": {
+     "q": 4.83,
+     "b": "1xBet"
+    },
+    "Esito 1X2|2": {
+     "q": 8.5,
+     "b": "Unibet (SE)"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.87,
+     "b": "Matchbook"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.12,
+     "b": "Unibet (SE)"
+    },
+    "Gol|Over 2,75": {
+     "q": 2.09,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,75": {
+     "q": 1.81,
+     "b": "Pinnacle"
+    }
+   }
+  },
+  {
+   "id": 7,
+   "data": "2026-12-06T19:45:00+00:00",
+   "h": "Milan",
+   "a": "Parma",
+   "arbitro": null,
+   "lam": [
+    2.73,
+    0.63,
+    9.0,
+    3.1
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 1.26,
+     "b": "Betfair"
+    },
+    "Esito 1X2|X": {
+     "q": 7.36,
+     "b": "1xBet"
+    },
+    "Esito 1X2|2": {
+     "q": 16.0,
+     "b": "migliore"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.56,
+     "b": "LeoVegas (SE)"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.5,
+     "b": "migliore"
+    },
+    "Gol|Over 3,5": {
+     "q": 2.44,
+     "b": "1xBet"
+    },
+    "Gol|Under 3,5": {
+     "q": 1.65,
+     "b": "1xBet"
+    },
+    "Gol|Over 3,0": {
+     "q": 1.93,
+     "b": "Coolbet"
+    },
+    "Gol|Under 3,0": {
+     "q": 1.96,
+     "b": "Coolbet"
+    }
+   }
+  },
+  {
+   "id": 8,
+   "data": "2026-12-07T17:30:00+00:00",
+   "h": "Venezia",
+   "a": "Sassuolo",
+   "arbitro": null,
+   "lam": [
+    1.23,
+    1.42,
+    9.5,
+    3.5
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 2.28,
+     "b": "1xBet"
+    },
+    "Esito 1X2|X": {
+     "q": 3.7,
+     "b": "Unibet (SE)"
+    },
+    "Esito 1X2|2": {
+     "q": 3.55,
+     "b": "Betfair"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.81,
+     "b": "Coolbet"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.19,
+     "b": "1xBet"
+    },
+    "Gol|Over 2,75": {
+     "q": 2.01,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,75": {
+     "q": 1.88,
+     "b": "Pinnacle"
+    }
+   }
+  },
+  {
+   "id": 9,
+   "data": "2026-12-07T19:45:00+00:00",
+   "h": "Fiorentina",
+   "a": "Cagliari",
+   "arbitro": null,
+   "lam": [
+    1.34,
+    1.14,
+    9.7,
+    3.6
+   ],
+   "quote": {
+    "Esito 1X2|1": {
+     "q": 1.75,
+     "b": "Betfair"
+    },
+    "Esito 1X2|X": {
+     "q": 4.25,
+     "b": "Unibet (SE)"
+    },
+    "Esito 1X2|2": {
+     "q": 5.6,
+     "b": "Unibet (SE)"
+    },
+    "Gol|Over 2,5": {
+     "q": 1.8,
+     "b": "Matchbook"
+    },
+    "Gol|Under 2,5": {
+     "q": 2.25,
+     "b": "1xBet"
+    },
+    "Gol|Over 2,75": {
+     "q": 1.97,
+     "b": "Pinnacle"
+    },
+    "Gol|Under 2,75": {
+     "q": 1.92,
+     "b": "Pinnacle"
+    },
+    "Gol|Over 3,0": {
+     "q": 2.19,
+     "b": "Coolbet"
+    },
+    "Gol|Under 3,0": {
+     "q": 1.75,
+     "b": "Coolbet"
+    }
+   }
+  }
+ ]
 }
