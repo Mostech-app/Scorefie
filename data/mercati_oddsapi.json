@@ -1,27 +1,41 @@
 {
  "h2h": [
-  "Como",
-  "Monza",
+  "Genoa",
+  "Torino",
   "Draw",
-  "Frosinone",
-  "Inter Milan",
-  "Lecce",
-  "Napoli",
-  "Genoa"
+  "Atalanta BC",
+  "Lazio",
+  "Juventus",
+  "Udinese",
+  "AC Milan"
  ],
  "totals": [
   "Over",
   "Under"
  ],
  "h2h_lay": [
-  "Como",
-  "Monza",
+  "Genoa",
+  "Torino",
   "Draw",
-  "Frosinone",
-  "Inter Milan",
-  "Lecce",
-  "Napoli",
-  "Genoa"
+  "Atalanta BC",
+  "Lazio",
+  "Juventus",
+  "Udinese",
+  "AC Milan"
+ ],
+ "btts": [
+  "Yes",
+  "No"
+ ],
+ "double_chance": [
+  "Genoa or Draw",
+  "Torino or Draw",
+  "Genoa or Torino",
+  "Atalanta BC or Draw",
+  "Lazio or Draw",
+  "Atalanta BC or Lazio",
+  "Juventus or Draw",
+  "Udinese or Draw"
  ],
  "alternate_totals": [
   "Over",
@@ -34,19 +48,5 @@
  "alternate_totals_corners": [
   "Over",
   "Under"
- ],
- "btts": [
-  "Yes",
-  "No"
- ],
- "double_chance": [
-  "Como or Draw",
-  "Monza or Draw",
-  "Como or Monza",
-  "Frosinone or Draw",
-  "Inter Milan or Draw",
-  "Frosinone or Inter Milan",
-  "Lecce or Draw",
-  "Napoli or Draw"
  ]
 }
