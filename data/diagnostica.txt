@@ -1,9 +1,13 @@
 Partite giocate nel file dei risultati: 130
 Righe nel file delle prossime partite: 164, di cui Serie A: 10
 Colonne del file delle prossime partite: Div, Date, Time, HomeTeam, AwayTeam, Referee, B365H, B365D, B365A, BFDH, BFDD, BFDA, BVH, BVD, BVA, BWH, BWD, BWA, PPH, PPD, PPA, SKBH, SKBD, SKBA, MaxH, MaxD, MaxA, AvgH, AvgD, AvgA, BFEH, BFED, BFEA, B365>2.5, B365<2.5, Max>2.5, Max<2.5, Avg>2.5, Avg<2.5, BFE>2.5, BFE<2.5, AHh, B365AHH, B365AHA, MaxAHH, MaxAHA, AvgAHH, AvgAHA, BFEAHH, BFEAHA, B365CH, B365CD, B365CA, BFDCH, BFDCD, BFDCA, BVCH, BVCD, BVCA, BWCH, BWCD, BWCA, PPCH, PPCD, PPCA, SKBCH, SKBCD, SKBCA, MaxCH, MaxCD, MaxCA, AvgCH, AvgCD, AvgCA, BFECH, BFECD, BFECA, B365C>2.5, B365C<2.5, MaxC>2.5, MaxC<2.5, AvgC>2.5, AvgC<2.5, BFEC>2.5, BFEC<2.5, AHCh, B365CAHH, B365CAHA, MaxCAHH, MaxCAHA, AvgCAHH, AvgCAHA, BFECAHH, BFECAHA
-The Odds API: sport soccer_italy_serie_a, 16 partite elencate.
+The Odds API: sport soccer_italy_serie_a, 22 partite elencate.
 Nessuna corrispondenza su The Odds API per Bologna - Roma
 Nessuna corrispondenza su The Odds API per Monza - Como
 Nessuna corrispondenza su The Odds API per Frosinone - Inter
 Nessuna corrispondenza su The Odds API per Napoli - Lecce
-Crediti The Odds API rimasti: 453
+Nessuna corrispondenza su The Odds API per Genoa - Torino
+Nessuna corrispondenza su The Odds API per Lazio - Atalanta
+Nessuna corrispondenza su The Odds API per Juventus - Udinese
+Nessuna corrispondenza su The Odds API per Milan - Parma
+Crediti The Odds API rimasti: 441
