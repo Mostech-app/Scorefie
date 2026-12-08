@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T07:23+00:00",
+ "aggiornato": "2026-12-08T07:04+00:00",
  "partite": [
   {
    "id": 0,
@@ -9,9 +9,9 @@
    "arbitro": null,
    "lam": [
     0.93,
-    2.04,
-    9.7,
-    3.9
+    1.77,
+    9.9,
+    4.1
    ],
    "quote": {
     "Esito 1X2|1": {
@@ -43,10 +43,10 @@
    "a": "Como",
    "arbitro": null,
    "lam": [
-    0.99,
-    2.16,
-    9.6,
-    2.9
+    1.09,
+    1.87,
+    9.4,
+    2.8
    ],
    "quote": {
     "Esito 1X2|1": {
@@ -78,9 +78,9 @@
    "a": "Inter",
    "arbitro": null,
    "lam": [
-    1.93,
-    2.33,
-    11.0,
+    2.31,
+    2.58,
+    11.1,
     3.1
    ],
    "quote": {
@@ -113,10 +113,10 @@
    "a": "Lecce",
    "arbitro": null,
    "lam": [
-    2.05,
-    0.76,
-    10.1,
-    3.4
+    1.84,
+    0.74,
+    10.4,
+    3.3
    ],
    "quote": {
     "Esito 1X2|1": {
@@ -148,10 +148,10 @@
    "a": "Torino",
    "arbitro": null,
    "lam": [
-    1.19,
-    1.18,
-    9.3,
-    3.2
+    1.29,
+    1.22,
+    9.2,
+    3.3
    ],
    "quote": {
     "Esito 1X2|1": {
@@ -183,10 +183,10 @@
    "a": "Atalanta",
    "arbitro": null,
    "lam": [
-    2.81,
-    0.94,
-    9.8,
-    2.7
+    2.85,
+    0.99,
+    9.9,
+    2.9
    ],
    "quote": {
     "Esito 1X2|1": {
@@ -218,10 +218,10 @@
    "a": "Udinese",
    "arbitro": null,
    "lam": [
-    1.98,
-    0.85,
-    10.7,
-    3.0
+    2.35,
+    0.74,
+    10.6,
+    2.9
    ],
    "quote": {
     "Esito 1X2|1": {
@@ -253,9 +253,9 @@
    "a": "Parma",
    "arbitro": null,
    "lam": [
-    2.73,
-    0.63,
-    9.0,
+    2.61,
+    0.55,
+    9.1,
     3.1
    ],
    "quote": {
@@ -288,263 +288,31 @@
    "a": "Sassuolo",
    "arbitro": null,
    "lam": [
-    1.23,
-    1.42,
-    9.5,
-    3.5
+    1.36,
+    1.34,
+    9.6,
+    3.8
    ],
    "quote": {
     "Esito 1X2|1": {
-     "q": 2.36,
-     "b": "1xBet"
+     "q": 2.25,
+     "b": "migliore"
     },
     "Esito 1X2|X": {
-     "q": 3.7,
-     "b": "Unibet (SE)"
+     "q": 3.55,
+     "b": "migliore"
     },
     "Esito 1X2|2": {
-     "q": 3.4,
-     "b": "Betfair"
+     "q": 3.3,
+     "b": "migliore"
     },
     "Gol|Over 2,5": {
-     "q": 1.94,
-     "b": "Matchbook"
+     "q": 1.77,
+     "b": "migliore"
     },
     "Gol|Under 2,5": {
      "q": 2.1,
      "b": "migliore"
-    },
-    "Gol|Over 2,75": {
-     "q": 2.13,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 2,75": {
-     "q": 1.79,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 1,75": {
-     "q": 1.33,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 2,0": {
-     "q": 1.43,
-     "b": "1xBet"
-    },
-    "Gol|Over 2,25": {
-     "q": 1.65,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 3,0": {
-     "q": 2.52,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 3,25": {
-     "q": 2.84,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 3,5": {
-     "q": 3.14,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 3,75": {
-     "q": 3.84,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 1,75": {
-     "q": 3.46,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 2,0": {
-     "q": 3.1,
-     "b": "Coolbet"
-    },
-    "Gol|Under 2,25": {
-     "q": 2.32,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 3,0": {
-     "q": 1.61,
-     "b": "Coolbet"
-    },
-    "Gol|Under 3,25": {
-     "q": 1.46,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 3,5": {
-     "q": 1.41,
-     "b": "Coolbet"
-    },
-    "Gol|Under 3,75": {
-     "q": 1.28,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 3,5": {
-     "q": 2.13,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 2,5": {
-     "q": 1.47,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 3,0": {
-     "q": 1.7,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 4,0": {
-     "q": 2.82,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 4,5": {
-     "q": 3.31,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 3,5": {
-     "q": 1.73,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 2,5": {
-     "q": 2.6,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 3,0": {
-     "q": 2.13,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 4,0": {
-     "q": 1.43,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 4,5": {
-     "q": 1.31,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 9,5": {
-     "q": 1.96,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 8,5": {
-     "q": 1.57,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 9,0": {
-     "q": 1.72,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 10,0": {
-     "q": 2.22,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 10,5": {
-     "q": 2.47,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 9,5": {
-     "q": 1.87,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 8,5": {
-     "q": 2.35,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 9,0": {
-     "q": 2.1,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 10,0": {
-     "q": 1.65,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 10,5": {
-     "q": 1.52,
-     "b": "Pinnacle"
-    },
-    "Gol|Gol (GG)": {
-     "q": 1.73,
-     "b": "Matchbook"
-    },
-    "Gol|No gol (NG)": {
-     "q": 2.32,
-     "b": "Matchbook"
-    },
-    "Doppia chance|X2": {
-     "q": 1.66,
-     "b": "Pinnacle"
-    },
-    "Doppia chance|1X": {
-     "q": 1.39,
-     "b": "1xBet"
-    },
-    "Doppia chance|12": {
-     "q": 1.35,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 1,0": {
-     "q": 1.07,
-     "b": "Coolbet"
-    },
-    "Gol|Over 1,5": {
-     "q": 1.28,
-     "b": "Coolbet"
-    },
-    "Gol|Over 4,0": {
-     "q": 5.3,
-     "b": "Coolbet"
-    },
-    "Gol|Over 4,5": {
-     "q": 6.2,
-     "b": "Coolbet"
-    },
-    "Gol|Over 5,0": {
-     "q": 12.0,
-     "b": "Coolbet"
-    },
-    "Gol|Over 5,5": {
-     "q": 13.0,
-     "b": "Coolbet"
-    },
-    "Gol|Over 6,5": {
-     "q": 9.8,
-     "b": "1xBet"
-    },
-    "Gol|Over 7,5": {
-     "q": 11.6,
-     "b": "1xBet"
-    },
-    "Gol|Under 0,5": {
-     "q": 11.6,
-     "b": "1xBet"
-    },
-    "Gol|Under 1,0": {
-     "q": 10.0,
-     "b": "Coolbet"
-    },
-    "Gol|Under 1,5": {
-     "q": 4.0,
-     "b": "Coolbet"
-    },
-    "Gol|Under 4,0": {
-     "q": 1.19,
-     "b": "Coolbet"
-    },
-    "Gol|Under 4,5": {
-     "q": 1.15,
-     "b": "Coolbet"
-    },
-    "Gol|Under 5,0": {
-     "q": 1.06,
-     "b": "Coolbet"
-    },
-    "Gol|Under 5,5": {
-     "q": 1.05,
-     "b": "Coolbet"
-    },
-    "Gol|Under 6,5": {
-     "q": 1.02,
-     "b": "1xBet"
-    },
-    "Gol|Over 0,5": {
-     "q": 1.06,
-     "b": "Coolbet"
     }
    }
   },
@@ -555,263 +323,31 @@
    "a": "Cagliari",
    "arbitro": null,
    "lam": [
-    1.34,
-    1.14,
-    9.7,
+    1.55,
+    1.09,
+    9.8,
     3.6
    ],
    "quote": {
     "Esito 1X2|1": {
-     "q": 1.79,
-     "b": "Betfair"
+     "q": 1.69,
+     "b": "migliore"
     },
     "Esito 1X2|X": {
-     "q": 4.1,
-     "b": "Unibet (SE)"
+     "q": 4.0,
+     "b": "migliore"
     },
     "Esito 1X2|2": {
-     "q": 5.3,
-     "b": "Unibet (SE)"
+     "q": 5.25,
+     "b": "migliore"
     },
     "Gol|Over 2,5": {
-     "q": 1.83,
-     "b": "1xBet"
+     "q": 1.73,
+     "b": "migliore"
     },
     "Gol|Under 2,5": {
-     "q": 2.16,
-     "b": "Matchbook"
-    },
-    "Gol|Over 2,75": {
-     "q": 2.02,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 2,75": {
-     "q": 1.88,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 1,75": {
-     "q": 1.3,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 2,0": {
-     "q": 1.38,
-     "b": "Coolbet"
-    },
-    "Gol|Over 2,25": {
-     "q": 1.59,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 3,0": {
-     "q": 2.35,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 3,25": {
-     "q": 2.66,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 3,5": {
-     "q": 3.0,
-     "b": "Coolbet"
-    },
-    "Gol|Over 3,75": {
-     "q": 3.59,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 1,75": {
-     "q": 3.67,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 2,0": {
-     "q": 3.25,
-     "b": "Coolbet"
-    },
-    "Gol|Under 2,25": {
-     "q": 2.46,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 3,0": {
-     "q": 1.65,
-     "b": "1xBet"
-    },
-    "Gol|Under 3,25": {
-     "q": 1.51,
-     "b": "Pinnacle"
-    },
-    "Gol|Under 3,5": {
-     "q": 1.44,
-     "b": "Coolbet"
-    },
-    "Gol|Under 3,75": {
-     "q": 1.31,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 3,0": {
-     "q": 1.76,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 2,0": {
-     "q": 1.17,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 2,5": {
-     "q": 1.47,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 3,5": {
-     "q": 2.27,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Over 4,0": {
-     "q": 2.97,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 3,0": {
-     "q": 2.08,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 2,0": {
-     "q": 4.73,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 2,5": {
-     "q": 2.66,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 3,5": {
-     "q": 1.62,
-     "b": "Pinnacle"
-    },
-    "Cartellini|Under 4,0": {
-     "q": 1.37,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 9,5": {
-     "q": 1.85,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 8,5": {
-     "q": 1.49,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 9,0": {
-     "q": 1.62,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 10,0": {
-     "q": 2.08,
-     "b": "Pinnacle"
-    },
-    "Corner|Over 10,5": {
-     "q": 2.32,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 9,5": {
-     "q": 1.98,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 8,5": {
-     "q": 2.54,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 9,0": {
-     "q": 2.27,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 10,0": {
-     "q": 1.75,
-     "b": "Pinnacle"
-    },
-    "Corner|Under 10,5": {
-     "q": 1.58,
-     "b": "Pinnacle"
-    },
-    "Gol|Gol (GG)": {
-     "q": 1.78,
-     "b": "Matchbook"
-    },
-    "Gol|No gol (NG)": {
-     "q": 2.22,
-     "b": "Matchbook"
-    },
-    "Doppia chance|X2": {
-     "q": 2.16,
-     "b": "1xBet"
-    },
-    "Doppia chance|1X": {
-     "q": 1.22,
-     "b": "Pinnacle"
-    },
-    "Doppia chance|12": {
-     "q": 1.29,
-     "b": "Pinnacle"
-    },
-    "Gol|Over 1,0": {
-     "q": 1.06,
-     "b": "Coolbet"
-    },
-    "Gol|Over 1,5": {
-     "q": 1.26,
-     "b": "Coolbet"
-    },
-    "Gol|Over 4,0": {
-     "q": 4.95,
-     "b": "Coolbet"
-    },
-    "Gol|Over 4,5": {
-     "q": 5.8,
-     "b": "Coolbet"
-    },
-    "Gol|Over 5,0": {
-     "q": 11.0,
-     "b": "Coolbet"
-    },
-    "Gol|Over 5,5": {
-     "q": 12.0,
-     "b": "Coolbet"
-    },
-    "Gol|Over 6,5": {
-     "q": 9.8,
-     "b": "1xBet"
-    },
-    "Gol|Over 7,5": {
-     "q": 11.6,
-     "b": "1xBet"
-    },
-    "Gol|Under 0,5": {
-     "q": 12.5,
-     "b": "Coolbet"
-    },
-    "Gol|Under 1,0": {
-     "q": 11.0,
-     "b": "Coolbet"
-    },
-    "Gol|Under 1,5": {
-     "q": 4.2,
-     "b": "Coolbet"
-    },
-    "Gol|Under 4,0": {
-     "q": 1.21,
-     "b": "Coolbet"
-    },
-    "Gol|Under 4,5": {
-     "q": 1.17,
-     "b": "Coolbet"
-    },
-    "Gol|Under 5,0": {
-     "q": 1.06,
-     "b": "Coolbet"
-    },
-    "Gol|Under 5,5": {
-     "q": 1.06,
-     "b": "Coolbet"
-    },
-    "Gol|Under 6,5": {
-     "q": 1.02,
-     "b": "1xBet"
-    },
-    "Gol|Over 0,5": {
-     "q": 1.05,
-     "b": "Coolbet"
+     "q": 2.15,
+     "b": "migliore"
     }
    }
   }
