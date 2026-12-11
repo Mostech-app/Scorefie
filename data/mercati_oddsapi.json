@@ -1,26 +1,52 @@
 {
  "h2h": [
-  "Frosinone",
-  "Udinese",
-  "Draw",
   "Cagliari",
   "Venezia",
+  "Draw",
   "Lecce",
   "Sassuolo",
-  "Bologna"
+  "Bologna",
+  "Como",
+  "AS Roma"
  ],
  "totals": [
   "Over",
   "Under"
  ],
  "h2h_lay": [
-  "Frosinone",
-  "Udinese",
-  "Draw",
   "Cagliari",
   "Venezia",
+  "Draw",
   "Lecce",
   "Sassuolo",
-  "Bologna"
+  "Bologna",
+  "Como",
+  "AS Roma"
+ ],
+ "alternate_totals": [
+  "Over",
+  "Under"
+ ],
+ "alternate_totals_cards": [
+  "Over",
+  "Under"
+ ],
+ "alternate_totals_corners": [
+  "Over",
+  "Under"
+ ],
+ "btts": [
+  "Yes",
+  "No"
+ ],
+ "double_chance": [
+  "Cagliari or Draw",
+  "Venezia or Draw",
+  "Cagliari or Venezia",
+  "Lecce or Draw",
+  "Sassuolo or Draw",
+  "Lecce or Sassuolo",
+  "Bologna or Draw",
+  "Como or Draw"
  ]
 }
