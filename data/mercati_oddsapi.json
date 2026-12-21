@@ -1,52 +1,26 @@
 {
  "h2h": [
-  "Bologna",
-  "Fiorentina",
-  "Draw",
   "Cagliari",
+  "Genoa",
+  "Draw",
+  "Fiorentina",
+  "Lazio",
   "Torino",
-  "Monza",
   "Venezia",
-  "Genoa"
+  "AS Roma"
  ],
  "totals": [
   "Over",
   "Under"
  ],
  "h2h_lay": [
-  "Bologna",
-  "Fiorentina",
-  "Draw",
   "Cagliari",
+  "Genoa",
+  "Draw",
+  "Fiorentina",
+  "Lazio",
   "Torino",
-  "Monza",
   "Venezia",
-  "Genoa"
- ],
- "alternate_totals": [
-  "Over",
-  "Under"
- ],
- "alternate_totals_cards": [
-  "Over",
-  "Under"
- ],
- "alternate_totals_corners": [
-  "Over",
-  "Under"
- ],
- "btts": [
-  "Yes",
-  "No"
- ],
- "double_chance": [
-  "Cagliari or Draw",
-  "Torino or Draw",
-  "Cagliari or Torino",
-  "Monza or Draw",
-  "Venezia or Draw",
-  "Monza or Venezia",
-  "Genoa or Draw",
-  "Udinese or Draw"
+  "AS Roma"
  ]
 }
