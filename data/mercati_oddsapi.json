@@ -22,5 +22,31 @@
   "Torino",
   "Venezia",
   "AS Roma"
+ ],
+ "alternate_totals": [
+  "Over",
+  "Under"
+ ],
+ "alternate_totals_cards": [
+  "Over",
+  "Under"
+ ],
+ "alternate_totals_corners": [
+  "Over",
+  "Under"
+ ],
+ "btts": [
+  "Yes",
+  "No"
+ ],
+ "double_chance": [
+  "Cagliari or Draw",
+  "Genoa or Draw",
+  "Cagliari or Genoa",
+  "Fiorentina or Draw",
+  "Lazio or Draw",
+  "Fiorentina or Lazio",
+  "Torino or Draw",
+  "Venezia or Draw"
  ]
 }
