@@ -40,13 +40,13 @@
   "No"
  ],
  "double_chance": [
-  "Cagliari or Draw",
-  "Genoa or Draw",
-  "Cagliari or Genoa",
   "Fiorentina or Draw",
   "Lazio or Draw",
   "Fiorentina or Lazio",
   "Torino or Draw",
-  "Venezia or Draw"
+  "Venezia or Draw",
+  "Torino or Venezia",
+  "AS Roma or Draw",
+  "Frosinone or Draw"
  ]
 }
